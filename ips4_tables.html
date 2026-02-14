@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <title>Programming Languages Table</title>
+        <style>
+            h1{
+                text-align: center;
+            }
+
+            caption{
+                text-align: center;
+                caption-side: top;
+            }
+
+            table,th,td{
+                border:2px solid black;
+            }
+            table {
+                border-collapse: collapse;
+                width: 100%;
+            }
+
+            th{
+                background-color:#b0b8b4
+            }
+
+            td{
+                text-align: center;
+            }
+
+            ul{
+                list-style-position: inside;
+                text-align: left;
+            }
+
+            tr:nth-child(even)
+            {
+                background-color: #f8e4dd;
+            }
+
+            tr:nth-child(odd)
+            {
+                background-color: #FFF5D7
+            }
+
+            tr:nth-child(even):hover {
+                background-color: #EFB6C8;
+            }
+
+            tr:nth-child(odd):hover
+            {
+                background-color: #FFE893;
+            }
+
+            body{
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            }
+
+        </style>
+    </head>
+    <body>
+        <h1>Programming Languages Information</h1>
+        <table>
+            <caption> A Guide to your Code</caption>
+
+            <tr>
+                <th rowspan="2" style="width:10%;">Language</th>
+                <th colspan="4" style="height: 50px;">Details</th> 
+            </tr>
+
+            <tr style="height: 50px;">
+                <th>Download Link</th>
+                <th>Website to refer</th>
+                <th>Pre-requisite</th>
+                <th>Advantages</th>
+            </tr>
+
+            <tr>
+                <th>Python</th>
+                <td>
+                    <a href="https://www.python.org/downloads/">Python Download</a>
+                </td>
+                <td>
+                    <a href="https://www.python.org/about/gettingstarted/" target="_blank">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBrR4UTcJrTf6szO2gMgI4LSl5-jJ0ILN6tDGy7ts0DbESfxjDqT82BID1mgk62z0cABcODh-OhTwlQwJr0KPV_I-K5gsFxvbP8oxrJ3Oj7WDeflPyhMJ_viHwAcVyRiwYEBHGYNAVGw4/s1600/python-programming.png" alt="Python Getting Started" style="width: 250px; height: 150px;">
+                    </a>
+                </td>
+                <td>Basic programming concepts</td>
+                <td>
+                    <ul>
+                        <li>Easy to learn and read</li>
+                        <li>Huge community and support</li>
+                        <li>Versatile (web, AI, data science, automation, etc.)</li>
+                        <li>Rich library ecosystem</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <th>Java</th>
+                <td>
+                    <a href="https://www.oracle.com/java/technologies/javase-jdk11-downloads.html">Java Download</a>
+                </td>
+                <td>
+                    <a href="https://docs.oracle.com/javase/tutorial/" target="_blank">
+                        <img src="https://miro.medium.com/v2/resize:fit:651/1*6prBkZ_-Kkafm5VwqtFB6g.png" alt="Java Tutorials" style="width: 250px; height: 150px;">
+                    </a>
+                </td>
+                <td>Basic programming concepts</td>
+                <td>
+                    <ul>
+                        <li>Strong Object-Oriented Programming principles</li>
+                        <li>Cross-platform with JVM (Write Once, Run Anywhere)</li>
+                        <li>Wide use in enterprise applications</li>
+                        <li>Strong community and corporate support (especially from Oracle)</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <th>JavaScript</th>
+                <td>
+                    <a href="https://nodejs.org/en/download">NodeJS Download</a>
+                </td>
+                <td>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ4qe-TiNdb7kONl0a1C3a1R3H9TPWKSJeGg&s" alt="JavaScript Tutorials" style="width: 250px; height: 150px;">
+                    </a>
+                </td>
+                <td>Basic understanding of HTML and CSS</td>
+                <td>
+                    <ul>
+                        <li>Runs in every web browser</li>
+                        <li>Essential for web development (both front-end and back-end)</li>
+                        <li>Supports asynchronous programming</li>
+                        <li>Large ecosystem with many frameworks and libraries (React, Node.js, etc.)</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <th>C++</th>
+                <td>
+                    <a href="https://sourceforge.net/projects/mingw/">MinGW download</a>
+                </td>
+                <td>
+                    <a href="https://www.learncpp.com/" target="_blank">
+                        <img src="https://miro.medium.com/v2/resize:fit:1400/0*L6wObMfAdFcUISN2.png" alt="C++ Tutorials" style="width: 250px; height: 150px;">
+                    </a>
+                </td>
+                <td>Understanding of basic programming (especially C)</td>
+                <td>
+                    <ul>
+                        <li>High performance (close to hardware)</li>
+                        <li>Used in system programming, game development, and embedded systems</li>
+                        <li>Offers low-level memory manipulation and control</li>
+                        <li>Rich library support for complex tasks</li>
+                    </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <th rowspan="1">Ruby</th>
+                <td rowspan="2" colspan="2">
+                    <a href="https://www.ruby-lang.org/en/downloads/">Ruby Download</a><br>
+                    <a href="https://www.ruby-lang.org/en/documentation/quickstart/" target="_blank">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ruby_logo.svg/1200px-Ruby_logo.svg.png" alt="Ruby Quickstart" style="width: 250px; height: 150px;">
+                    </a>
+                </td>
+                <td>
+                    <p>Basic programming concepts (variables, loops, conditions)</p>
+                </td>
+                <td>
+                    <ul>
+                        <li>Dynamic and flexible</li>
+                        <li>Strong community support</li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <th rowspan="1">PHP</th>
+                
+                <td>
+                    <ul>
+                        <p>Object-Oriented Programming (OOP)</p>
+                    </ul>
+                </td>
+                <td>
+                    <ul>
+                        <li>Integrates well with databases</li>
+                        <li>Dynamic Typing</li>
+                    </ul>
+                </td>
+        </table>
+        <p><b>23BRS1338</b></p>
+    </body>
+</html>

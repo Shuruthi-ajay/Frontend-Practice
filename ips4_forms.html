@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parking System Questionnaire</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+            color: #0056b3;
+        }
+
+        form {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+        }
+
+        fieldset {
+            border: 2px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #0056b3;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        input[type="radio"], input[type="checkbox"] {
+            width: auto;
+        }
+
+        input[type="submit"], input[type="reset"] {
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-right: 10px;
+        }
+
+        input[type="submit"]:hover, input[type="reset"]:hover {
+            background-color: #004494;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+        
+    </style>
+</head>
+
+
+<body>
+        <h1>Questionnaire</h1>
+        <form>
+            <fieldset>
+                <legend>Personal Details</legend>
+                <label for="fullName">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Full name" required>
+                <br><br>
+                <label for="birthday">Date Of Birth:</label>
+                <input type="date" id="birthday" name="birthday">
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="xyz@abc.com" required>
+                <br><br>
+                <label for="number">Phone No:</label>
+                <input type="text" id="number" name="number" required>
+                <br><br>
+            </fieldset>
+            
+            <bt><br>
+            
+            <fieldset>
+                <legend>Vehicle Details</legend>
+                <label for="license">License Number:</label>
+                <input type="text" id="license" name="license" required>
+                <br><br>
+                <label for="vehicleModel">Vehicle Model:</label>
+                <select id="vehicleModel" name="vehicleModel" required>
+                    <option value="sedan">Sedan</option>
+                    <option value="suv">SUV</option>
+                    <option value="hatchback">Hatchback</option>
+                    <option value="electric">Electric</option>
+                    <option value="other">Other</option>
+                </select><br><br>
+                <label>Number of Wheels: </label> <br>
+                <input type="radio" id="two" name="two" value="Two-Wheeler">
+                <label for="two">Two-Wheeler</label><br>
+                <input type="radio" id="four" name="four" value="Four-Wheeler">
+                <label for="four">Four-Wheeler</label><br>
+                <input type="radio" id="oth" name="oth" value="Other">
+                <label for="oth">Other</label><br>
+            </fieldset><br><br>
+            
+            <fieldset>
+            <legend>Parking Preferences</legend>
+            <label>Floor:</label>
+            <select id="floor" name="floor" required>
+                    <option value="1">Floor 1</option>
+                    <option value="2">Floor 2</option>
+                    <option value="3">Floor 3</option>
+                </select><br><br>
+                
+                <label for="specialRequirements">Requirements:</label><br>
+                <textarea id="spl" name="spl" rows="4" cols="50" placeholder="Enter your text here"></textarea><br><br>
+                <label for="parkingDuration">Duration of Parking:</label><br>
+                <label>From:</label>
+                <input type="time" id="startTime" name="startTime" required>
+                <label>To:<label>
+                <input type="time" id="endTime" name="endTime" required><br><br>
+            </fieldset>
+            
+            <br><br>
+            
+            <fieldset>
+                <legend>Feedback and Notifications</legend>
+                <label>Receive Notifications on Updates:</label><br>
+                <input type="checkbox" id="sms" name="notifications" value="sms">
+                <label for="sms">SMS</label><br>
+                <input type="checkbox" id="mail" name="notifications" value="email">
+                <label for="mail">Email</label><br>
+                <input type="checkbox" id="app" name="notifications" value="app">
+                <label for="app">App Notification</label><br><br>
+
+                <label for="rating">Rate our Parking System:</label><br>
+                <label>1</label>
+                <input type="range" id="rating" name="rating" min="1" max="5" step="1">
+                <label>5</label><br><br>
+                <label for="suggestions">Suggestions for Improvement(In 100 characters):</label><br>
+                <textarea id="suggestions" name="suggestions" rows="4" cols="50" maxlength="100" placeholder="Enter your text here"></textarea><br><br>
+            </fieldset>
+            
+            <fieldset>
+            <legend>Parking Details</legend>
+            <label for="myfile">Upload ID Proof:</label>
+            <input type="file" id="myfile" name="myfile"> <br><br>
+            </fieldset>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+
+
+        <p><b>23BRS1338</b></p>
+  </body>
+</html>

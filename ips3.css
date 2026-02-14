@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f0f8ff;
+}
+
+header {
+    background-color: #1e90ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header p {
+    color: white;
+    font-style: italic;
+}
+
+h2 {
+    color: #ff6347;
+}
+
+h3 {
+    color: #32cd32;
+}
+
+p {
+    color: #555;
+    font-size: 1.1em;
+}
+
+
+
+
+a {
+    color: #ff1493;
+}
+
+ul {
+    color: #555;
+
+ul h3 {
+    color: #ff1493;
+}

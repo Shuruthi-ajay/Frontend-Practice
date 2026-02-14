@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>JS</title>
+    <style>
+      body{
+        font-family:Arial, sans-serif;
+        text-align:center;
+        padding:20px;
+        background-color:#f4f4f4;
+      }
+        
+      button{
+        padding:10px;
+        margin:10px;
+        font-size:16px;
+        cursor:pointer;
+        border:none;
+        background-color:#007bff;
+        color:white;
+        border-radius:5px;
+      }
+      
+      button:hover{
+        background-color: #0056b3;
+      }
+      
+      input{
+        padding: 8px;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Interactive Tools</h1>
+    </header>
+    <br><br>
+    <ol>
+      <li>
+        <h3>Show Even Numbers from 1-50</h3>
+        <button onclick="displayEven()">Display</button>
+        <p id="even"></p>
+      </li>
+      <li>
+        <h3>Calculate Factorial</h3>
+        <input type="number" id="factorialIn" placeholder="Enter a number">
+        <button onclick="calculateFactorial()">Compute</button>
+        <p id="factorialRes"></p>
+      </li>
+      <li>
+        <h3>Sum of Pre-defined array [1,2,3,4,5]</h3>
+        <button onclick="calculateSumArray()">Calculate</button>
+        <p id="arraySum"></p>
+      </li>
+      <li>
+        <h3>Calculate Student Average</h3>
+        <button onclick="calculateAverage()">Calculate</button>
+        <p id="average"></p>
+      </li>
+      <li>
+        <h3>Check for Palindrome</h3>
+        <input type="text" id="palindromeIn" placeholder="Enter a word">
+        <button onclick="checkPalindrome()">Check</button>
+        <p id="palindromeRes"></p>
+      </li>
+      <li>
+        <h3>Change Background Color</h3>
+        <button onclick="changeBgColor()">Change</button>
+      </li>
+      <li>
+        <h3>Fetch API Data</h3>
+        <button onclick="fetchAPIData()">Fetch</button>
+        <p id="apiData"></p>
+      </li>
+    </ol>
+    <p><b>23BRS1338</b></p>
+
+    <script>
+      function displayEven(){
+        let evenarr=[ ];
+        let index=0;
+        for (let i=2; i<=50; i+=2){
+          evenarr[index]=i;
+          index++;
+        }
+        document.getElementById("even").innerHTML=evenarr;
+      }
+      
+      function factorial(n){
+        if (n < 0){
+            return "Error: Factorial of negative numbers is undefined.";
+        }
+        else if (n===0 || n===1){
+          return 1;
+        }
+        else{
+            return n*factorial(n-1);
+        }
+    }
+        
+      function calculateFactorial(){
+        let num=parseInt(document.getElementById("factorialIn").value);
+        document.getElementById("factorialRes").innerHTML="Factorial: "+factorial(num);
+      }
+      
+      function calculateSumArray(){
+        const arr=[1,2,3,4,5];
+        var sum=0;
+        for (let i of arr){
+          sum+=i;
+        }
+        document.getElementById("arraySum").innerHTML="Sum is "+sum;
+      }
+
+      function calculateAverage(){
+        const student={name:"Mrithika",age:20,marks:[85,90,78,92]};
+        let len=student["marks"].length;
+        let val=0;
+        for (let i=0;i<len;i++){
+          val+=student["marks"][i];
+        }
+        let avg=val/len;
+        document.getElementById("average").innerHTML="Student Average Mark: "+avg;
+      }
+      
+      function checkPalindrome(){
+        let str=document.getElementById("palindromeIn").value.toLowerCase();
+        let reversed=str.split("").reverse().join("");
+        if (str==reversed){
+          document.getElementById("palindromeRes").innerHTML="Given String is a Palindrome";
+        }
+        else{
+          document.getElementById("palindromeRes").innerHTML="Given String is not a Palindrome";
+        }
+      }
+      
+      function changeBgColor(){
+        let r=Math.floor(Math.random()*256);
+        let g=Math.floor(Math.random()*256);
+        let b=Math.floor(Math.random()*256);
+        document.body.style.backgroundColor="rgb("+r+", "+g+", "+b+")";
+      }
+      
+      function fetchAPIData(){
+        fetch("https://jsonplaceholder.typicode.com/todos/1")
+          .then(function(response){
+            return response.json();
+          })
+          .then(function(data){
+            document.getElementById("apiData").innerText="Title: "+data.title;
+          })
+          .catch(function(error) {
+            document.getElementById("apiData").innerText="Error fetching data.";
+            console.error("Error:", error);
+          });
+      }
+    </script>
+</body>
+</html>
